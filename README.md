@@ -67,4 +67,4 @@ This project represents practical work with desktop application development usin
 
 ## Author
 
-Developed as an independent software development project.
+Developed as an independent software development project
