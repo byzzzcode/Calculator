@@ -8,6 +8,10 @@ A desktop calculator application built with C#, Windows Forms, and .NET 10.
 
 The project was developed to demonstrate practical knowledge of C# and Windows Forms, with an emphasis on application logic, custom controls, event handling, and input validation.
 
+## Application Preview
+
+![Calculator Application](Screenshots/AppCalculator.png)
+
 ## Features
 
 - Basic arithmetic operations: addition, subtraction, multiplication, and division.
